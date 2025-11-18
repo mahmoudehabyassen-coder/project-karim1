@@ -1,6 +1,7 @@
 # project-karim1
 using UnityEngine;
 using UnityEngine.Rendering;
+printf("karim car");
 
 public class cube_movement : MonoBehaviour ksokmak
 
